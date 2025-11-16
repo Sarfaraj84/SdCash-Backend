@@ -1,0 +1,9 @@
+{
+  "name": "@app/common",
+  "version": "1.0.0",
+  "description": "Common utilities and interfaces",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "echo 'Build command not yet implemented'"
+  }
+}

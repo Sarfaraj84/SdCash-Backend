@@ -1,0 +1,9 @@
+{
+  "name": "api-gateway",
+  "version": "1.0.0",
+  "description": "API Gateway for mobile money app",
+  "scripts": {
+    "build": "echo 'Build command not yet implemented'",
+    "start:dev": "echo 'Dev command not yet implemented'"
+  }
+}

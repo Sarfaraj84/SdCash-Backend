@@ -1,0 +1,42 @@
+{
+  "name": "sd-cash",
+  "version": "1.0.0",
+  "description": "Mobile Money Application Backend",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "prepare": "husky install",
+    "commit": "cz",
+    "lint": "eslint \"packages/**/src/**/*.ts\" --fix --quiet || echo \"No files to lint\"",
+    "lint:check": "eslint \"packages/**/src/**/*.ts\"",
+    "build": "npm run build --workspaces",
+    "build:gateway": "npm run build --workspace=api-gateway",
+    "dev:gateway": "npm run start:dev --workspace=api-gateway",
+    "docker:dev": "docker-compose -f docker-compose.dev.yml up -d --build",
+    "docker:prod": "docker-compose -f docker-compose.yml up -d --build",
+    "docker:down": "docker-compose down",
+    "test": "echo \"No tests yet\""
+  },
+  "devDependencies": {
+    "@commitlint/cli": "^17.0.0",
+    "@commitlint/config-conventional": "^17.0.0",
+    "@typescript-eslint/eslint-plugin": "^5.0.0",
+    "@typescript-eslint/parser": "^5.0.0",
+    "commitizen": "^4.2.5",
+    "cz-conventional-changelog": "^3.3.0",
+    "eslint": "^8.0.0",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-prettier": "^5.5.4",
+    "husky": "^8.0.0",
+    "lerna": "^5.1.0",
+    "prettier": "^3.6.2",
+    "typescript": "^4.9.0"
+  },
+  "config": {
+    "commitizen": {
+      "path": "./node_modules/cz-conventional-changelog"
+    }
+  }
+}
