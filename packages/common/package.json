@@ -3,7 +3,14 @@
   "version": "1.0.0",
   "description": "Common utilities and interfaces",
   "main": "dist/index.js",
+  "types": "dist/index.d.ts",
   "scripts": {
-    "build": "echo 'Build command not yet implemented'"
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@nestjs/common": "^9.0.0",
+    "class-validator": "^0.14.0",
+    "class-transformer": "^0.5.1"
   }
 }
